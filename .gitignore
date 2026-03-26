@@ -1,0 +1,10 @@
+pgdata/
+airflow-pgdata/
+airflow/logs/
+__pycache__/
+*.pyc
+.env
+*.zip
+*.exe
+tools/
+programs/

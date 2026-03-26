@@ -1,0 +1,7 @@
+id,name,email,company,status,created_at
+1,Rahul Sharma,rahul@techcorp.in,TechCorp India,new,2026-01-15
+2,Priya Mehta,priya@retailco.com,RetailCo,contacted,2026-01-18
+3,Amit Singh,amit@finserv.in,FinServ Ltd,qualified,2026-01-20
+4,Neha Gupta,neha@logistix.com,Logistix,new,2026-02-01
+5,Rohan Verma,rohan@cloudbiz.io,CloudBiz,lost,2026-02-05
+6,Vikram Bose,vikram@newco.in,NewCo,pending,2026-03-01
